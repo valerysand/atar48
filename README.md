@@ -1,11 +1,10 @@
 # Atar48 — сайты для малого бизнеса за 48 часов
 
-Статический сайт, публикуется через **Cloudflare Pages** при каждом push в `main`.
+Статический сайт, публикуется на Cloudflare при каждом push в `main`.
 
-## Настройки Cloudflare Pages
-- Framework preset: **None**
-- Build command: *(пусто)*
-- Build output directory: **public**
+## Настройки Cloudflare
+- **Workers** (рекомендуемый Cloudflare вариант): Build command — пусто, Deploy command — `npx wrangler deploy`. Конфиг — `wrangler.jsonc` (раздаёт папку `public/` как статические файлы).
+- **Pages** (запасной вариант): Framework preset — None, Build command — пусто, Build output directory — `public`.
 
 ## Что внутри `public/`
 - `index.html` — лендинг RU/HE с анкетой (заявки → Supabase `atar48_leads`)
