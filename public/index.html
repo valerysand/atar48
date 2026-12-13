@@ -358,7 +358,7 @@ footer:"© 2026 Atar48 · אשדוד, ישראל"}
 const qs=new URLSearchParams(location.search);
 let lang=qs.get('lang');
 if(!T[lang]){try{lang=localStorage.getItem('atar48_lang')}catch(e){lang=null}}
-if(!T[lang]){lang=(navigator.language||'').toLowerCase().startsWith('he')?'he':'ru'}
+if(!T[lang]){lang=/^(ru|uk|be|kk)/i.test(navigator.language||'')?'ru':'he'}
 function setLang(l){
   lang=l;const d=T[l];
   document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr';
