@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lina Nails — демо-сайт · Atar48</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2a1630;--muted:#7a6380;--pink:#ff7fb0;--vio:#a855f7;--bg:#fff7fb;--line:#f3dbe8}
+*{box-sizing:border-box}body{margin:0;font-family:Rubik,system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.demo{background:#2a1630;color:#fff;font-size:13px;text-align:center;padding:8px 12px}
+.demo a{color:#ffd1e6}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{font-weight:800;font-size:22px;letter-spacing:.3px}
+.logo span{color:var(--pink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--ink);color:#fff}
+.hero{border-radius:28px;padding:44px 28px;background:linear-gradient(135deg,#ffb3cf,#d9a6ff);color:#2a1630;margin-bottom:26px}
+h1{font-size:clamp(28px,4.5vw,44px);line-height:1.15;margin:0 0 12px}
+.hero p{font-size:18px;margin:0 0 22px;max-width:560px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:14px;padding:14px 22px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}
+.wa{background:#25d366;color:#fff}.nav{background:#fff;color:var(--ink);margin-inline-start:8px}
+h2{font-size:26px;margin:30px 0 14px}
+.list{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.item{display:flex;justify-content:space-between;gap:12px;padding:16px 18px;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}.item b{font-weight:500}.item span{font-weight:700;white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.gal div{aspect-ratio:1;border-radius:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px}
+.box p{margin:6px 0 0;color:var(--muted)}
+.rev{border:2px dashed var(--line);border-radius:20px;padding:22px;color:var(--muted);text-align:center;background:#fff}
+footer{padding:30px 0 60px;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:700px){.gal{grid-template-columns:repeat(2,1fr)}.row{grid-template-columns:1fr}.nav{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="demo"><span data-t="demo"></span> · <a href="../index.html" data-back data-t="back"></a></div>
+<div class="wrap">
+<header><div class="logo">Lina <span>Nails</span></div><div class="lang"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="he">עב</button></div></header>
+<section class="hero">
+  <h1 data-t="h1"></h1>
+  <p data-t="sub"></p>
+  <a class="btn wa" href="#" data-fake data-t="book"></a><a class="btn nav" href="#" data-fake data-t="waze"></a>
+</section>
+<h2 data-t="prices"></h2>
+<div class="list">
+  <div class="item"><b data-t="p1"></b><span>₪120</span></div>
+  <div class="item"><b data-t="p2"></b><span>₪200</span></div>
+  <div class="item"><b data-t="p3"></b><span>₪150</span></div>
+  <div class="item"><b data-t="p4"></b><span>₪40</span></div>
+</div>
+<h2 data-t="works"></h2>
+<div class="gal"><div style="background:linear-gradient(135deg,#ffc2d9,#ff8fb8)"></div><div style="background:linear-gradient(135deg,#e9c6ff,#b57bff)"></div><div style="background:linear-gradient(135deg,#ffd9c2,#ff9f7a)"></div><div style="background:linear-gradient(135deg,#ffe8f1,#f7b6d2)"></div></div>
+<h2 data-t="info"></h2>
+<div class="row">
+  <div class="box"><b data-t="hours_t"></b><p data-t="hours"></p></div>
+  <div class="box"><b data-t="addr_t"></b><p data-t="addr"></p></div>
+</div>
+<h2 data-t="reviews"></h2>
+<div class="rev" data-t="rev_ph"></div>
+</div>
+<footer data-t="foot"></footer>
+<script>
+const T={ru:{title:"Lina Nails — демо-сайт · Atar48",demo:"Демо-сайт вымышленного бизнеса",back:"← сделано в Atar48",
+h1:"Маникюр и педикюр в Ашдоде",sub:"Аккуратно, стерильно, без спешки. Запись онлайн за минуту.",book:"Записаться в WhatsApp",waze:"Как добраться",
+prices:"Услуги и цены",p1:"Маникюр с покрытием гель-лак",p2:"Наращивание ногтей",p3:"Педикюр с покрытием",p4:"Снятие покрытия",
+works:"Работы",info:"Часы и адрес",hours_t:"Часы работы",hours:"Вс–Чт 9:00–19:00 · Пт 9:00–13:00",addr_t:"Адрес",addr:"Ашдод · точный адрес — при записи",
+reviews:"Отзывы",rev_ph:"Здесь будут ваши настоящие отзывы из Google",foot:"Lina Nails · Ашдод",fake:"Это демо-кнопка. На вашем сайте она откроет WhatsApp или навигацию."},
+he:{title:"Lina Nails — אתר לדוגמה · Atar48",demo:"אתר לדוגמה של עסק בדיוני",back:"נבנה ב-Atar48 →",
+h1:"מניקור ופדיקור באשדוד",sub:"בקפידה, בסטריליות, בלי לחץ. קביעת תור אונליין בדקה.",book:"לקביעת תור בוואטסאפ",waze:"ניווט",
+prices:"שירותים ומחירים",p1:"מניקור עם לק ג'ל",p2:"בניית ציפורניים",p3:"פדיקור עם לק",p4:"הסרת לק",
+works:"עבודות",info:"שעות וכתובת",hours_t:"שעות פתיחה",hours:"א׳–ה׳ 9:00–19:00 · ו׳ 9:00–13:00",addr_t:"כתובת",addr:"אשדוד · כתובת מדויקת בעת קביעת התור",
+reviews:"ביקורות",rev_ph:"כאן יופיעו הביקורות האמיתיות שלך מגוגל",foot:"Lina Nails · אשדוד",fake:"זה כפתור לדוגמה. באתר שלך הוא יפתח וואטסאפ או ניווט."}};
+const qs=new URLSearchParams(location.search);let lang=T[qs.get('lang')]?qs.get('lang'):'ru';
+function setLang(l){lang=l;const d=T[l];document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr';document.title=d.title;
+document.querySelectorAll('[data-t]').forEach(e=>{if(d[e.dataset.t]!==undefined)e.textContent=d[e.dataset.t]});
+document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+document.querySelectorAll('[data-back]').forEach(a=>a.href='../index.html?lang='+l)}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+document.querySelectorAll('[data-fake]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();alert(T[lang].fake)}));
+setLang(lang);
+</script>
+</body>
+</html>

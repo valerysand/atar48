@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Черновик сайта · Atar48</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1d1830;--muted:#6b6580;--line:#ece8f3;--bg:#faf9fc;--card:#fff;--a1:#7c5cff;--a2:#ff7ab6;--hl:#ff7ab6;--acc:#5a3fd6;--fh:Rubik,system-ui,Arial,sans-serif;--r:20px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Rubik,system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+h1,h2,h3{font-family:var(--fh)}
+img{display:block;max-width:100%}
+.rib{background:#1d1830;color:#fff;font-size:13px;padding:10px 14px;text-align:center}
+.rib span{opacity:.8}
+.sty{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px;padding:8px 12px;background:#2c2640;color:#fff;font-size:13px}
+.sty button{border:1px solid rgba(255,255,255,.4);background:none;color:#fff;border-radius:999px;padding:5px 13px;font:inherit;cursor:pointer}
+.sty button.on{background:#fff;color:#1d1830;border-color:#fff;font-weight:700}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0}
+.logo{font-weight:800;font-size:20px;display:flex;align-items:center;gap:10px;min-width:0}
+.logo i{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--a1),var(--a2));font-style:normal;font-size:19px;flex:none;color:#fff}
+.logo i.mono{display:none}
+.logo b{font-family:var(--fh);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--card);flex:none}
+.lang button{border:0;background:none;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--ink);color:var(--bg)}
+.hero{border-radius:28px;padding:40px 26px;background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff;margin-bottom:8px}
+.hero.pic{display:grid;grid-template-columns:1.15fr .85fr;gap:26px;align-items:center}
+.hp{margin:0}
+.hp img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.tag{display:inline-block;font-size:12px;background:rgba(255,255,255,.22);border-radius:999px;padding:4px 10px;margin-bottom:12px}
+.hero h1{font-size:clamp(28px,4.6vw,46px);line-height:1.12;margin:0 0 10px}
+.hero p{font-size:18px;margin:0 0 22px;max-width:620px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:14px;padding:14px 22px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}
+.b-main{background:#fff;color:#1d1830}
+.b-wa{background:#25d366;color:#fff}
+.b-ghost{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.5)}
+h2{font-size:24px;margin:30px 0 12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px;white-space:pre-line}
+.list{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.item{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:15px 18px;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}.item b{font-weight:500}.item span{font-weight:700;white-space:nowrap}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.why div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;font-weight:500}
+.why div:before{content:"✓";display:block;color:var(--a1);font-weight:800;margin-bottom:4px}
+.ph{border:2px dashed var(--line);border-radius:18px;padding:20px;color:var(--muted);text-align:center;background:var(--card)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:16px;background:var(--line)}
+.up{border:2px dashed var(--line);border-radius:var(--r);padding:24px 18px;text-align:center;background:var(--card)}
+.up h3{margin:0 0 6px;font-size:20px}.up p{margin:0 auto 16px;color:var(--muted);max-width:460px}
+.up.mini{border:0;background:none;padding:14px 0 0}
+.b-up{position:relative;overflow:hidden;background:var(--ink);color:var(--bg)}
+.b-up input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:0}
+.b-up.dis{opacity:.6;pointer-events:none}
+.msg{margin-top:10px;color:var(--muted);font-size:14px}
+.cta{margin:34px 0 0;background:#1d1830;color:#fff;border-radius:24px;padding:26px}
+.cta h3{margin:0 0 8px;font-size:22px}.cta p{margin:0 0 16px;opacity:.85}
+.cta .btn{background:#ffb020;color:#1d1830}
+.cta .ok{background:#e7f7ee;color:#0b6b35;border-radius:14px;padding:14px}
+.state{padding:90px 20px;text-align:center;color:var(--muted)}
+.spin{width:34px;height:34px;border:4px solid var(--line);border-top-color:var(--a1);border-radius:50%;margin:0 auto 16px;animation:s 1s linear infinite}
+@keyframes s{to{transform:rotate(360deg)}}
+footer{padding:28px 0 60px;text-align:center;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+
+/* ── Стиль «Журнал»: бумага, крупная антиква, линии вместо карточек ── */
+body[data-s=ed]{--bg:#f6f2ec;--ink:#17140f;--muted:#6f675d;--line:#d8d0c4;--card:transparent;--r:0;--fh:"Playfair Display","Frank Ruhl Libre",Georgia,serif;font-weight:300}
+body[data-s=ed] .logo i.ic{display:none}
+body[data-s=ed] .logo i.mono{display:inline-grid;background:none;border:1px solid var(--ink);color:var(--ink);border-radius:50%;font-family:var(--fh);font-weight:700}
+body[data-s=ed] .logo b{font-weight:700}
+body[data-s=ed] .hero{background:none;color:var(--ink);border-radius:0;padding:34px 0 30px;border-bottom:1px solid var(--ink)}
+body[data-s=ed] .hero.pic{display:block}
+body[data-s=ed] .hp img{aspect-ratio:16/10;border-radius:0;box-shadow:none;margin-top:26px}
+body[data-s=ed] .tag{background:none;padding:0;border-radius:0;text-transform:uppercase;letter-spacing:.14em;color:var(--acc);font-weight:500}
+body[data-s=ed] .hero h1{font-size:clamp(38px,7vw,74px);line-height:1.04;font-weight:700;margin-bottom:16px}
+body[data-s=ed] .hero p{color:var(--muted);font-size:19px}
+body[data-s=ed] .btn{border-radius:0}
+body[data-s=ed] .b-wa,body[data-s=ed] .b-main{background:var(--ink);color:var(--bg)}
+body[data-s=ed] .b-ghost{background:none;color:var(--ink);border:1px solid var(--ink)}
+body[data-s=ed] .wrap{counter-reset:sec}
+body[data-s=ed] h2{counter-increment:sec;font-size:32px;font-weight:700;margin:46px 0 14px;padding-top:14px;border-top:1px solid var(--ink)}
+body[data-s=ed] .hero+h2{border-top:0;padding-top:0;margin-top:30px}
+body[data-s=ed] h2:before{content:counter(sec,decimal-leading-zero) " —";display:block;font:500 12px/1.4 Rubik,sans-serif;letter-spacing:.14em;color:var(--acc);margin-bottom:6px}
+body[data-s=ed] .list{border:0;border-radius:0;background:none}
+body[data-s=ed] .item{padding:14px 0;border-bottom:1px solid var(--line)}
+body[data-s=ed] .item:last-child{border-bottom:1px solid var(--line)}
+body[data-s=ed] .item b{order:1;font-family:var(--fh);font-size:21px;font-weight:500}
+body[data-s=ed] .item:after{content:"";order:2;flex:1;min-width:16px;border-bottom:1px dotted var(--muted);transform:translateY(-5px)}
+body[data-s=ed] .item span{order:3;font-weight:500}
+body[data-s=ed] .why{gap:0;border-top:2px solid var(--ink)}
+body[data-s=ed] .why div{background:none;border:0;border-radius:0;padding:16px 14px 16px 0;font-family:var(--fh);font-size:21px;font-weight:500}
+body[data-s=ed] .why div:before{content:"—";color:var(--acc);font-family:Rubik,sans-serif}
+body[data-s=ed] .card{border:0;border-top:1px solid var(--line);border-radius:0;padding:14px 0;font-size:17px}
+body[data-s=ed] .gal{gap:4px}
+body[data-s=ed] .gal img{border-radius:0}
+body[data-s=ed] .gal img:first-child{grid-column:span 2;grid-row:span 2}
+body[data-s=ed] .ph,body[data-s=ed] .up{border:1px solid var(--line);border-radius:0}
+body[data-s=ed] .up.mini{border:0}
+body[data-s=ed] .cta{background:var(--ink);color:var(--bg);border-radius:0}
+body[data-s=ed] .cta h3{font-size:30px}
+body[data-s=ed] .cta .btn{background:var(--bg);color:var(--ink);border-radius:0}
+
+/* ── Стиль «Контраст»: тёмный фон, широкий гротеск, яркий акцент ── */
+body[data-s=bold]{--bg:#0e0e11;--ink:#f4f4f6;--muted:#a1a1ab;--line:#2a2a31;--card:#17171c;--r:6px;--fh:Unbounded,"Secular One",Rubik,sans-serif}
+body[data-s=bold] .logo i{background:var(--hl);color:#0e0e11;border-radius:6px}
+body[data-s=bold] .logo b{text-transform:uppercase;font-size:17px;letter-spacing:.02em}
+body[data-s=bold] .hero{position:relative;overflow:hidden;background:#17171c;border:1px solid var(--line);border-radius:8px;padding:44px 24px 40px}
+body[data-s=bold] .hero:before{content:"";position:absolute;top:0;bottom:0;inset-inline-start:0;width:8px;background:var(--hl)}
+body[data-s=bold] .hero.pic{display:flex;flex-direction:column;justify-content:flex-end;min-height:460px;background:linear-gradient(180deg,rgba(14,14,17,.25),rgba(14,14,17,.92)),var(--hp) center/cover}
+body[data-s=bold] .hp{display:none}
+body[data-s=bold] .tag{background:var(--hl);color:#0e0e11;border-radius:4px;font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+body[data-s=bold] .hero h1{font-size:clamp(28px,5.4vw,54px);line-height:1.1;text-transform:uppercase;font-weight:800}
+body[data-s=bold] .hero p{color:#c9c9d1}
+body[data-s=bold] .btn{border-radius:6px}
+body[data-s=bold] .b-main{background:var(--hl);color:#0e0e11}
+body[data-s=bold] .b-ghost{background:none;border:1px solid #4a4a55;color:var(--ink)}
+body[data-s=bold] h2{text-transform:uppercase;font-size:20px;font-weight:800;letter-spacing:.02em;margin-top:42px}
+body[data-s=bold] h2:after{content:"";display:block;width:44px;height:6px;background:var(--hl);margin-top:10px}
+body[data-s=bold] .list{display:grid;grid-template-columns:1fr 1fr;gap:10px;background:none;border:0;overflow:visible}
+body[data-s=bold] .item{flex-direction:column;align-items:flex-start;gap:6px;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px}
+body[data-s=bold] .item:last-child{border-bottom:1px solid var(--line)}
+body[data-s=bold] .item span{color:var(--hl);font-family:var(--fh);font-size:19px}
+body[data-s=bold] .why div{border-radius:6px}
+body[data-s=bold] .why div:before{content:"■";color:var(--hl);font-size:12px}
+body[data-s=bold] .gal{gap:6px}
+body[data-s=bold] .gal img{border-radius:4px}
+body[data-s=bold] .ph,body[data-s=bold] .up{border:1px dashed #3a3a44}
+body[data-s=bold] .up.mini{border:0}
+body[data-s=bold] .cta{background:var(--hl);color:#0e0e11;border-radius:8px}
+body[data-s=bold] .cta p{opacity:.8}
+body[data-s=bold] .cta .btn{background:#0e0e11;color:#fff}
+body[data-s=bold] .lang button.on{background:var(--hl);color:#0e0e11}
+
+@media(max-width:700px){
+.why,.row{grid-template-columns:1fr}
+.hero{padding:32px 20px}
+.hero.pic{grid-template-columns:1fr}
+.hp img{aspect-ratio:4/3}
+.gal{grid-template-columns:1fr 1fr}
+body[data-s=ed] .hero{padding:26px 0}
+body[data-s=bold] .list{grid-template-columns:1fr}
+body[data-s=bold] .hero.pic{min-height:420px}
+}
+</style>
+</head>
+<body>
+<div id="app"><div class="state"><div class="spin"></div><div id="ld">…</div></div></div>
+<script>
+const SB='https://ldilkyeobszdvphhlbuj.supabase.co';
+const KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImxkaWxreWVvYnN6ZHZwaGhsYnVqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5MzM0NTIsImV4cCI6MjExMjUwOTQ1Mn0.jWiXqoA5YGZClehZ9jYxu1ppEOLLaMQ_-bxOLpEQ0DM';
+const H={'apikey':KEY,'Authorization':'Bearer '+KEY,'Content-Type':'application/json'};
+const FN=SB+'/functions/v1/atar48-generate';
+const PUB=SB+'/storage/v1/object/public/atar48-photos/';
+const STYLES=['soft','ed','bold'];
+const FONTS={ed:'family=Playfair+Display:wght@500;700&family=Frank+Ruhl+Libre:wght@500;700',bold:'family=Unbounded:wght@600;800&family=Secular+One'};
+const MAXP=12;
+const qs=new URLSearchParams(location.search);
+const id=qs.get('id')||'';
+let lang=qs.get('lang')==='he'?'he':'ru';
+let style=STYLES.includes(qs.get('s'))?qs.get('s'):'';
+let data=null,aiState='idle',wanted=false,photos=[],busy=false,upMsg='';
+
+const UI={
+ru:{draft:'черновик',rib:'Черновик сайта собран автоматически.',rib2:'Финальную версию на двух языках Валерий доведёт вручную.',
+style:'Стиль сайта:',snames:{soft:'Нежный',ed:'Журнал',bold:'Контраст'},
+works:'Работы',upT:'Добавьте фото своих работ',upP:'3–10 фото — и черновик станет вашим сайтом. Фото видны только по ссылке на этот черновик.',
+upB:'📷 Добавить фото',upMore:'+ Ещё фото',upProg:'Загружаю {n} из {t}…',upOk:'Готово! Фото уже на сайте.',upErr:'Часть фото не загрузилась — попробуйте ещё раз.',
+services:'Услуги и цены',about:'О нас',why:'Почему мы',contacts:'Контакты',reviews:'Отзывы',rev_ph:'Здесь будут ваши настоящие отзывы из Google',
+hours:'Часы работы — добавим в финальной версии',nav:'Как добраться',call:'Позвонить',tg:'Написать в Telegram',mail:'Написать на почту',
+ctaT:'Нравится черновик?',ctaP:'Доведём тексты и фото, добавим второй язык и запустим на вашем адресе. ₪490 — цена для первых 10 клиентов. Оплата — только когда всё понравится.',
+ctaB:'Хочу этот сайт',thanks:'Отлично! Валерий напишет вам в течение 24 часов, чтобы довести сайт и запустить.',
+notfound:'Черновик не найден. Проверьте ссылку.',err:'Не получилось загрузить черновик. Обновите страницу.',loading:'Собираем черновик…',
+ai:'✨ Тексты улучшены ИИ',aiwait:'✨ ИИ дописывает тексты…',noserv:'Здесь будет ваш прайс',footer:'Черновик · сделано в Atar48',
+methods:{whatsapp:'WhatsApp',telegram:'Telegram',email:'Почта',phone:'Телефон'}},
+he:{draft:'טיוטה',rib:'טיוטת האתר נבנתה אוטומטית.',rib2:'את הגרסה הסופית בשתי שפות ולרי ישלים ידנית.',
+style:'סגנון האתר:',snames:{soft:'עדין',ed:'מגזין',bold:'בולט'},
+works:'עבודות',upT:'הוסיפו תמונות של העבודות שלכם',upP:'3–10 תמונות — והטיוטה תהפוך לאתר שלכם. התמונות גלויות רק דרך הקישור לטיוטה הזו.',
+upB:'📷 להוסיף תמונות',upMore:'+ עוד תמונות',upProg:'מעלה {n} מתוך {t}…',upOk:'מוכן! התמונות כבר באתר.',upErr:'חלק מהתמונות לא עלו — נסו שוב.',
+services:'שירותים ומחירים',about:'עלינו',why:'למה אנחנו',contacts:'יצירת קשר',reviews:'ביקורות',rev_ph:'כאן יופיעו הביקורות האמיתיות שלך מגוגל',
+hours:'שעות פעילות — נוסיף בגרסה הסופית',nav:'ניווט',call:'להתקשר',tg:'לכתוב בטלגרם',mail:'לשלוח מייל',
+ctaT:'אהבת את הטיוטה?',ctaP:'נשפר טקסטים ותמונות, נוסיף שפה שנייה ונעלה את האתר לאוויר בכתובת שלך. 490 ₪ — מחיר ל-10 הלקוחות הראשונים. משלמים רק כשהכול מתאים.',
+ctaB:'אני רוצה את האתר הזה',thanks:'מעולה! ולרי יכתוב לך תוך 24 שעות כדי להשלים את האתר ולהעלות אותו לאוויר.',
+notfound:'הטיוטה לא נמצאה. כדאי לבדוק את הקישור.',err:'לא הצלחנו לטעון את הטיוטה. נסו לרענן את העמוד.',loading:'בונים את הטיוטה…',
+ai:'✨ הטקסטים שופרו בעזרת AI',aiwait:'✨ ה-AI משלים את הטקסטים…',noserv:'כאן יופיע המחירון שלך',footer:'טיוטה · נבנתה ב-Atar48',
+methods:{whatsapp:'וואטסאפ',telegram:'טלגרם',email:'מייל',phone:'טלפון'}}
+};
+
+const CATS=[
+{re:/маник|ногт|педик|бров|ресниц|салон|красот|парикмах|барбер|стриж|косметол|массаж|эпиляц|макияж|ציפורנ|מניקור|פדיקור|גבות|ריסים|מספר|ספרות|קוסמטי|עיסוי|איפור|nail|beauty|barber|hair|lash|brow|spa|massage|makeup/i,icon:'💅',a1:'#ff7ab6',a2:'#a65cff',st:'soft',
+ ru:{tag:'Аккуратно, без спешки. Запись онлайн за минуту.',cta:'Записаться',why:['Аккуратная работа','Запись без звонков — в WhatsApp','Иврит и русский']},
+ he:{tag:'בקפידה ובלי לחץ. קביעת תור אונליין בדקה.',cta:'לקביעת תור',why:['עבודה מוקפדת','קביעת תור בוואטסאפ, בלי שיחות','עברית ורוסית']}},
+{re:/электр|сантех|ремонт|мастер на час|кондиц|уборк|клининг|грузчик|переезд|отделк|плитк|маляр|сборк|окна|двер|חשמל|אינסטל|שיפוצ|תיקונ|מזגנ|ניקיון|הובל|צבעי|ריצוף|הנדימן|electric|plumb|repair|handyman|clean|moving|paint/i,icon:'🛠️',a1:'#ffb020',a2:'#ff6a2f',st:'bold',
+ ru:{tag:'Приезжаю быстро, цену называю до начала работы.',cta:'Вызвать мастера',why:['Цена — до начала работы','Быстрый приезд','Иврит и русский']},
+ he:{tag:'מגיע מהר, המחיר נקבע לפני תחילת העבודה.',cta:'להזמנת בעל מקצוע',why:['מחיר לפני תחילת העבודה','הגעה מהירה','עברית ורוסית']}},
+{re:/торт|кондит|пекар|выпеч|кафе|ресторан|кейтер|еда|суши|пицц|десерт|עוג|קונדיטור|מאפ|קפה|מסעד|קייטר|אוכל|סושי|פיצ|קינוח|cake|bak|cafe|restaurant|cater|food|sushi|pizza|dessert/i,icon:'🍰',a1:'#ff8a5c',a2:'#ffc23d',st:'ed',
+ ru:{tag:'Свежо, вкусно и вовремя. Заказ в один клик.',cta:'Заказать',why:['Свежие продукты','Заказ в WhatsApp','Иврит и русский']},
+ he:{tag:'טרי, טעים ובזמן. הזמנה בלחיצה אחת.',cta:'להזמנה',why:['חומרי גלם טריים','הזמנה בוואטסאפ','עברית ורוסית']}},
+{re:/репетит|урок|курс|обучен|школ|кружок|математ|англий|иврит|музык|подготовк|מורה|שיעור|קורס|לימוד|חוג|מתמטיק|אנגלית|מוזיק|tutor|lesson|course|school|music|teacher/i,icon:'📚',a1:'#4f7cff',a2:'#33c3a4',st:'ed',
+ ru:{tag:'Понятно, спокойно и с результатом. Первый урок — знакомство.',cta:'Записаться на урок',why:['Индивидуальный подход','Онлайн и вживую','Иврит и русский']},
+ he:{tag:'ברור, רגוע ועם תוצאות. שיעור ראשון — היכרות.',cta:'לקביעת שיעור',why:['יחס אישי','אונליין ופרונטלי','עברית ורוסית']}},
+{re:/тренер|фитнес|йог|пилатес|диетол|нутрицио|психолог|физиотер|растяжк|מאמנ|כושר|יוגה|פילאטיס|תזונ|פסיכולוג|פיזיותרפ|fitness|yoga|pilates|coach|therap|nutrition/i,icon:'💪',a1:'#22b07d',a2:'#3a7bff',st:'bold',
+ ru:{tag:'Индивидуальный подход и понятный план. Первая встреча — знакомство.',cta:'Записаться',why:['Индивидуальный план','Удобное расписание','Иврит и русский']},
+ he:{tag:'יחס אישי ותוכנית ברורה. פגישה ראשונה — היכרות.',cta:'לקביעת פגישה',why:['תוכנית אישית','לוח זמנים נוח','עברית ורוסית']}},
+{re:/авто|машин|шиномонт|мойк|эвакуат|רכב|מוסך|צמיג|שטיפ|גרר|garage|auto|tire/i,icon:'🚗',a1:'#3a4a6b',a2:'#ff7a2f',st:'bold',
+ ru:{tag:'Честная диагностика и понятная цена.',cta:'Записаться',why:['Цена до начала работы','Быстро и аккуратно','Иврит и русский']},
+ he:{tag:'אבחון הוגן ומחיר ברור.',cta:'לקביעת תור',why:['מחיר לפני תחילת העבודה','מהיר ומסודר','עברית ורוסית']}},
+{re:/$^/,icon:'⭐',a1:'#7c5cff',a2:'#ff7ab6',st:'ed',
+ ru:{tag:'Делаем качественно и в срок. Напишите — ответим быстро.',cta:'Связаться',why:['Аккуратная работа','Быстрый ответ','Иврит и русский']},
+ he:{tag:'עבודה איכותית ובזמן. כתבו לנו — נענה מהר.',cta:'ליצירת קשר',why:['עבודה מסודרת','מענה מהיר','עברית ורוסית']}}
+];
+
+function el(tag,attrs,...kids){
+  const e=document.createElement(tag);
+  if(attrs)for(const k in attrs){if(k==='text')e.textContent=attrs[k];else if(k==='class')e.className=attrs[k];else e.setAttribute(k,attrs[k]);}
+  for(const c of kids){if(c==null||c===false)continue;e.appendChild(typeof c==='string'?document.createTextNode(c):c);}
+  return e;
+}
+function cap(s){s=(s||'').trim();return s?s.charAt(0).toUpperCase()+s.slice(1):s}
+function detect(text){for(const c of CATS){if(c.re.test(text))return c;}return CATS[CATS.length-1]}
+function rgb(h){h=h.replace('#','');return[0,2,4].map(i=>parseInt(h.substr(i,2),16))}
+function lum(h){const w=[.2126,.7152,.0722];return rgb(h).reduce((a,v,i)=>{v/=255;return a+w[i]*(v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4))},0)}
+function darken(h,k){return'#'+rgb(h).map(v=>Math.round(v*(1-k)).toString(16).padStart(2,'0')).join('')}
+function loadFonts(s){
+  if(!FONTS[s]||document.getElementById('f-'+s))return;
+  const l=document.createElement('link');l.id='f-'+s;l.rel='stylesheet';
+  l.href='https://fonts.googleapis.com/css2?'+FONTS[s]+'&display=swap';document.head.appendChild(l);
+}
+function parseServices(details){
+  if(!details)return[];
+  const out=[];
+  for(const raw of details.split(/\n|;/)){
+    const line=raw.trim();if(!line)continue;
+    const m=line.match(/^(.*?)[\s:—–-]*(₪\s?\d[\d.,]*|\d[\d.,]*\s?(?:₪|шек\S*|ש"ח|ש״ח|nis))\s*$/i);
+    if(m&&m[1].trim())out.push({name:cap(m[1].replace(/[\s:—–-]+$/,'')),price:m[2].replace(/\s+/g,' ').trim()});
+  }
+  return out.slice(0,8);
+}
+function contactLinks(L,c,u){
+  const m=L.contact_method,v=(L.contact||'').trim(),digits=v.replace(/\D/g,'');
+  const intl=digits.startsWith('0')?'972'+digits.slice(1):digits;
+  const links=[];
+  if(m==='whatsapp'&&digits.length>=9)links.push({href:'https://wa.me/'+intl,label:c[lang].cta+' · WhatsApp',cls:'b-wa'});
+  if((m==='whatsapp'||m==='phone')&&digits.length>=9)links.push({href:'tel:+'+intl,label:u.call,cls:m==='phone'?'b-main':'b-ghost'});
+  if(m==='telegram'&&v)links.push({href:'https://t.me/'+v.replace(/^@/,'').replace(/^https?:\/\/t\.me\//,''),label:u.tg,cls:'b-main'});
+  if(m==='email'&&v.includes('@'))links.push({href:'mailto:'+v,label:u.mail,cls:'b-main'});
+  return links;
+}
+function langSwitch(){
+  const box=el('div',{class:'lang'});
+  for(const l of ['ru','he']){
+    const b=el('button',{type:'button',class:l===lang?'on':'',text:l==='ru'?'RU':'עב'});
+    b.addEventListener('click',()=>{lang=l;render()});
+    box.appendChild(b);
+  }
+  return box;
+}
+function styleBar(u){
+  const box=el('div',{class:'sty'},el('span',{text:u.style}));
+  for(const s of STYLES){
+    const b=el('button',{type:'button',class:s===style?'on':'',text:u.snames[s]});
+    b.addEventListener('click',()=>{
+      if(s===style)return;
+      style=s;
+      const p=new URLSearchParams(location.search);p.set('s',s);
+      try{history.replaceState(null,'','?'+p.toString())}catch(e){}
+      render();track('style_pick',s);
+    });
+    box.appendChild(b);
+  }
+  return box;
+}
+function photoBlock(u){
+  const out=[];
+  if(photos.length)out.push(el('div',{class:'gal'},...photos.map(p=>el('img',{src:PUB+p,alt:'',loading:'lazy'}))));
+  if(photos.length<MAXP){
+    const inp=el('input',{type:'file',accept:'image/*',multiple:''});
+    inp.addEventListener('change',()=>{const f=Array.from(inp.files||[]);inp.value='';uploadAll(f)});
+    const btn=el('label',{class:'btn b-up'+(busy?' dis':'')},photos.length?u.upMore:u.upB,inp);
+    const msg=upMsg?el('div',{class:'msg',text:upMsg}):null;
+    out.push(photos.length?el('div',{class:'up mini'},btn,msg):el('div',{class:'up'},el('h3',{text:u.upT}),el('p',{text:u.upP}),btn,msg));
+  }
+  return out;
+}
+function ctaBlock(u){
+  const box=el('div',{class:'cta'},el('h3',{text:u.ctaT}),el('p',{text:u.ctaP}));
+  if(wanted)box.appendChild(el('div',{class:'ok',text:u.thanks}));
+  else{const b=el('button',{class:'btn',type:'button',text:u.ctaB});b.addEventListener('click',want);box.appendChild(b)}
+  return box;
+}
+function render(){
+  const u=UI[lang];
+  document.documentElement.lang=lang;document.documentElement.dir=lang==='he'?'rtl':'ltr';
+  if(!data)return;
+  const L=data.lead,ai=data.ai&&data.ai[lang]?data.ai[lang]:null;
+  const c=detect([L.business_type,L.business_name,L.details].join(' '));
+  if(!style)style=c.st;
+  loadFonts(style);
+  document.body.dataset.s=style;
+  const rs=document.documentElement.style;
+  rs.setProperty('--a1',c.a1);rs.setProperty('--a2',c.a2);
+  rs.setProperty('--hl',lum(c.a1)>=lum(c.a2)?c.a1:c.a2);
+  rs.setProperty('--acc',darken(c.a1,.35));
+  document.title=L.business_name+' · '+u.draft;
+  const headline=ai?ai.headline:cap([L.business_type,L.city].filter(Boolean).join(' · ')||L.business_name);
+  const tagline=ai?ai.tagline:c[lang].tag;
+  const services=ai&&ai.services&&ai.services.length?ai.services:parseServices(L.details);
+  const about=ai&&ai.about?ai.about:(services.length?'':(L.details||''));
+  const why=ai&&ai.why&&ai.why.length?ai.why:c[lang].why;
+  const links=contactLinks(L,c,u);
+  const waze='https://waze.com/ul?q='+encodeURIComponent([L.business_name,L.city].filter(Boolean).join(' '));
+  const tag=aiState==='working'?el('span',{class:'tag',text:u.aiwait}):(ai?el('span',{class:'tag',text:u.ai}):null);
+  const ini=(Array.from((L.business_name||'?').trim())[0]||'?').toUpperCase();
+  const pic=photos.length?PUB+photos[0]:'';
+  const hero=el('section',{class:'hero'+(pic?' pic':'')},
+    el('div',{class:'ht'},tag,el('h1',{text:headline}),el('p',{text:tagline}),
+      el('div',{class:'btns'},...links.map(l=>el('a',{class:'btn '+l.cls,href:l.href,target:'_blank',rel:'noopener',text:l.label})),
+        el('a',{class:'btn b-ghost',href:waze,target:'_blank',rel:'noopener',text:u.nav}))),
+    pic?el('figure',{class:'hp'},el('img',{src:pic,alt:''})):null);
+  if(pic)hero.style.setProperty('--hp','url("'+pic+'")');
+  document.getElementById('app').replaceChildren(
+    el('div',{class:'rib'},el('b',{text:u.rib}),' ',el('span',{text:u.rib2})),
+    styleBar(u),
+    el('div',{class:'wrap'},
+      el('header',null,el('div',{class:'logo'},el('i',{class:'ic',text:c.icon}),el('i',{class:'mono',text:ini}),el('b',{text:L.business_name})),langSwitch()),
+      hero,
+      el('h2',{text:u.works}),...photoBlock(u),
+      el('h2',{text:u.services}),
+      services.length?el('div',{class:'list'},...services.map(s=>el('div',{class:'item'},el('b',{text:s.name}),s.price?el('span',{text:s.price}):null))):el('div',{class:'ph',text:u.noserv}),
+      about?el('h2',{text:u.about}):null,about?el('div',{class:'card',text:about}):null,
+      el('h2',{text:u.why}),el('div',{class:'why'},...why.map(w=>el('div',{text:w}))),
+      el('h2',{text:u.contacts}),
+      el('div',{class:'row'},el('div',{class:'card',text:(L.city?L.city+'\n':'')+u.hours}),el('div',{class:'card',text:(u.methods[L.contact_method]||'')+': '+L.contact})),
+      el('h2',{text:u.reviews}),el('div',{class:'ph',text:u.rev_ph}),
+      ctaBlock(u)),
+    el('footer',null,el('a',{href:'index.html?lang='+lang,text:u.footer}))
+  );
+}
+async function fetchDraft(){
+  const r=await fetch(SB+'/rest/v1/rpc/atar48_get_draft',{method:'POST',headers:H,body:JSON.stringify({p_id:id})});
+  if(!r.ok)throw new Error('rpc '+r.status);
+  return r.json();
+}
+function track(kind,meta){
+  try{
+    const b={lead_id:id,kind:kind,lang:lang};if(meta)b.meta=meta;
+    fetch(SB+'/rest/v1/atar48_events',{method:'POST',headers:Object.assign({},H,{'Prefer':'return=minimal'}),body:JSON.stringify(b)});
+  }catch(e){}
+}
+async function shrink(file){
+  const url=URL.createObjectURL(file);
+  try{
+    const img=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=url});
+    const k=Math.min(1,1600/Math.max(img.naturalWidth,img.naturalHeight));
+    const c=document.createElement('canvas');
+    c.width=Math.max(1,Math.round(img.naturalWidth*k));c.height=Math.max(1,Math.round(img.naturalHeight*k));
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(img,0,0,c.width,c.height);
+    return await new Promise(ok=>c.toBlob(ok,'image/jpeg',0.84));
+  }finally{URL.revokeObjectURL(url)}
+}
+async function uploadAll(files){
+  files=files.filter(f=>/^image\//.test(f.type)||/\.(jpe?g|png|webp|heic|heif)$/i.test(f.name||'')).slice(0,Math.max(0,MAXP-photos.length));
+  if(!files.length||busy)return;
+  busy=true;let done=0,fail=0;
+  for(const f of files){
+    upMsg=UI[lang].upProg.replace('{n}',String(done+fail+1)).replace('{t}',String(files.length));render();
+    try{
+      const blob=await shrink(f);
+      if(!blob)throw new Error('encode');
+      const r=await fetch(FN+'?mode=photo&id='+encodeURIComponent(id),{method:'POST',headers:{apikey:KEY,Authorization:'Bearer '+KEY,'Content-Type':'image/jpeg'},body:blob});
+      const j=await r.json().catch(()=>({}));
+      if(r.ok&&j.path){photos.push(j.path);done++}else{fail++;if(j.status==='limit')break}
+    }catch(e){fail++}
+  }
+  busy=false;upMsg=fail?UI[lang].upErr:(done?UI[lang].upOk:'');render();
+}
+async function want(){
+  wanted=true;render();track('want_site',style);
+  try{fetch(FN,{method:'POST',headers:H,keepalive:true,body:JSON.stringify({id:id,mode:'want',style:style})})}catch(e){}
+}
+async function improve(){
+  aiState='working';render();
+  try{
+    const r=await fetch(FN,{method:'POST',headers:H,body:JSON.stringify({id:id,mode:'generate'})});
+    const j=r.ok?await r.json():{};
+    if(j.status==='ok'||j.status==='exists'){const d=await fetchDraft();if(d&&d.lead){data=d;if(Array.isArray(d.photos))photos=d.photos}}
+  }catch(e){}
+  aiState='done';render();
+}
+async function load(){
+  const ld=document.getElementById('ld');ld.textContent=UI[lang].loading;
+  if(!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(id)){ld.textContent=UI[lang].notfound;return}
+  try{
+    const d=await fetchDraft();
+    if(!d||!d.lead){ld.textContent=UI[lang].notfound;return}
+    data=d;photos=Array.isArray(d.photos)?d.photos:[];
+    if(!qs.get('lang')&&d.lead.page_lang==='he')lang='he';
+    render();track('draft_view');
+    if(!d.ai)improve();
+  }catch(e){ld.textContent=UI[lang].err}
+}
+load();
+</script>
+</body>
+</html>

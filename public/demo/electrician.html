@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Михаэль — электрик · демо-сайт · Atar48</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#141a24;--muted:#5f6b7d;--y:#ffc21a;--o:#ff7a2f;--bg:#f5f6f8;--line:#e2e6ec}
+*{box-sizing:border-box}body{margin:0;font-family:Rubik,system-ui,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+.demo{background:var(--ink);color:#fff;font-size:13px;text-align:center;padding:8px 12px}.demo a{color:var(--y)}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{font-weight:800;font-size:21px;display:flex;align-items:center;gap:8px}
+.logo i{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--y);font-style:normal}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--ink);color:#fff}
+.hero{border-radius:26px;padding:40px 28px;background:var(--ink);color:#fff;margin-bottom:24px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset-inline-end:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,var(--y),transparent 70%);opacity:.5}
+h1{font-size:clamp(27px,4.3vw,42px);line-height:1.15;margin:0 0 12px;position:relative}
+.hero p{font-size:18px;opacity:.9;margin:0 0 22px;max-width:580px;position:relative}
+.btns{display:flex;flex-wrap:wrap;gap:10px;position:relative}
+.btn{display:inline-flex;align-items:center;border:0;border-radius:14px;padding:14px 22px;font:inherit;font-weight:700;font-size:16px;text-decoration:none;cursor:pointer}
+.call{background:var(--y);color:var(--ink)}.wa{background:#25d366;color:#fff}
+h2{font-size:25px;margin:28px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;font-weight:500}
+.card:before{content:"⚡";display:block;font-size:22px;margin-bottom:8px}
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.why div{background:#fff;border-inline-start:4px solid var(--o);border-radius:12px;padding:14px 16px}
+.area{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px}
+.rev{border:2px dashed var(--line);border-radius:18px;padding:22px;color:var(--muted);text-align:center;background:#fff}
+footer{padding:30px 0 60px;text-align:center;color:var(--muted);font-size:14px}
+@media(max-width:760px){.grid,.why{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo"><span data-t="demo"></span> · <a href="../index.html" data-back data-t="back"></a></div>
+<div class="wrap">
+<header><div class="logo"><i>⚡</i><span data-t="name"></span></div><div class="lang"><button type="button" data-lang="ru">RU</button><button type="button" data-lang="he">עב</button></div></header>
+<section class="hero">
+  <h1 data-t="h1"></h1>
+  <p data-t="sub"></p>
+  <div class="btns"><a class="btn call" href="#" data-fake data-t="call"></a><a class="btn wa" href="#" data-fake data-t="wa"></a></div>
+</section>
+<h2 data-t="services"></h2>
+<div class="grid"><div class="card" data-t="s1"></div><div class="card" data-t="s2"></div><div class="card" data-t="s3"></div><div class="card" data-t="s4"></div><div class="card" data-t="s5"></div><div class="card" data-t="s6"></div></div>
+<h2 data-t="why"></h2>
+<div class="why"><div data-t="w1"></div><div data-t="w2"></div><div data-t="w3"></div></div>
+<h2 data-t="area_t"></h2>
+<div class="area" data-t="area"></div>
+<h2 data-t="reviews"></h2>
+<div class="rev" data-t="rev_ph"></div>
+</div>
+<footer data-t="foot"></footer>
+<script>
+const T={ru:{title:"Михаэль — электрик · демо-сайт · Atar48",demo:"Демо-сайт вымышленного бизнеса",back:"← сделано в Atar48",name:"Михаэль · Электрик",
+h1:"Электрик в Ашдоде и районе — приезжаю в день обращения",sub:"Розетки, щитки, бойлеры, короткие замыкания. Говорю на иврите и русском.",call:"Позвонить",wa:"Написать в WhatsApp",
+services:"Что делаю",s1:"Замена и установка розеток",s2:"Подключение бойлера и таймера",s3:"Поиск и устранение замыканий",s4:"Электрощиток: проверка и ремонт",s5:"Освещение и люстры",s6:"Подключение кондиционера",
+why:"Почему мне звонят",w1:"Цену называю до начала работы",w2:"Убираю за собой",w3:"Гарантия на работу",
+area_t:"Где работаю",area:"Ашдод, Ашкелон, Явне, Гедера и окрестности",reviews:"Отзывы",rev_ph:"Здесь будут ваши настоящие отзывы из Google",
+foot:"Михаэль · Электрик · Ашдод",fake:"Это демо-кнопка. На вашем сайте она позвонит или откроет WhatsApp."},
+he:{title:"מיכאל — חשמלאי · אתר לדוגמה · Atar48",demo:"אתר לדוגמה של עסק בדיוני",back:"נבנה ב-Atar48 →",name:"מיכאל · חשמלאי",
+h1:"חשמלאי באשדוד והסביבה — מגיע ביום הפנייה",sub:"שקעים, לוחות חשמל, דודים, קצרים. מדבר עברית ורוסית.",call:"להתקשר",wa:"לכתוב בוואטסאפ",
+services:"מה אני עושה",s1:"החלפה והתקנה של שקעים",s2:"חיבור דוד וטיימר",s3:"איתור ותיקון קצרים",s4:"לוח חשמל: בדיקה ותיקון",s5:"תאורה ונברשות",s6:"חיבור מזגן",
+why:"למה מתקשרים אליי",w1:"המחיר נקבע לפני תחילת העבודה",w2:"משאיר נקי אחריי",w3:"אחריות על העבודה",
+area_t:"איפה אני עובד",area:"אשדוד, אשקלון, יבנה, גדרה והסביבה",reviews:"ביקורות",rev_ph:"כאן יופיעו הביקורות האמיתיות שלך מגוגל",
+foot:"מיכאל · חשמלאי · אשדוד",fake:"זה כפתור לדוגמה. באתר שלך הוא יחייג או יפתח וואטסאפ."}};
+const qs=new URLSearchParams(location.search);let lang=T[qs.get('lang')]?qs.get('lang'):'ru';
+function setLang(l){lang=l;const d=T[l];document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr';document.title=d.title;
+document.querySelectorAll('[data-t]').forEach(e=>{if(d[e.dataset.t]!==undefined)e.textContent=d[e.dataset.t]});
+document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
+document.querySelectorAll('[data-back]').forEach(a=>a.href='../index.html?lang='+l)}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+document.querySelectorAll('[data-fake]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();alert(T[lang].fake)}));
+setLang(lang);
+</script>
+</body>
+</html>
