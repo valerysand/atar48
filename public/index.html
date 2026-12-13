@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Atar48 — сайт для бизнеса на иврите и русском за 48 часов</title>
-<meta name="description" content="Одностраничный сайт для вашего бизнеса на иврите и русском за 48 часов. Сначала бесплатный черновик — платите, только если понравился.">
+<title>Atar48 — сайт для бизнеса за 2 минуты, на иврите и русском</title>
+<meta name="description" content="Конструктор сайтов для малого бизнеса в Израиле: ответьте на 3 вопроса — и сразу получите свой сайт на иврите и русском. Бесплатно.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Сайт для бизнеса на иврите и русском — за 48 часов">
-<meta property="og:description" content="Сначала бесплатный черновик. Понравился — платите. ₪490 для первых 10 клиентов.">
+<meta property="og:title" content="Создайте сайт своего бизнеса — за 2 минуты">
+<meta property="og:description" content="3 вопроса — и ваш сайт на иврите и русском готов. Стиль, фото, кнопка WhatsApp. Бесплатно.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
@@ -33,23 +33,42 @@ nav a.l:hover{color:var(--ink)}
 .btn:active{transform:scale(.98)}
 .btn.p{background:var(--accent);color:#fff;box-shadow:0 8px 24px rgba(255,122,47,.35)}
 .btn.s{background:#fff;color:var(--ink);border:1px solid var(--line)}
-.btn.sm{padding:9px 14px;font-size:14px;border-radius:10px}
-.hero{padding:56px 0 40px}
-.hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center}
+.btn.g{background:none;color:var(--muted);padding-inline:6px;box-shadow:none}
+.btn[disabled]{opacity:.6;pointer-events:none}
+.hero{padding:44px 0 34px}
+.hero .grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
 .kicker{display:inline-block;background:#e8ecff;color:var(--brand);font-weight:700;font-size:13px;padding:6px 12px;border-radius:999px;margin-bottom:14px}
 h1{font-size:clamp(30px,4.6vw,50px);line-height:1.12;margin:0 0 16px;letter-spacing:-.5px}
-.lead{font-size:19px;color:var(--muted);margin:0 0 26px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.note{margin-top:14px;font-size:14px;color:var(--muted)}
-.phone{justify-self:center;width:230px;height:440px;border-radius:34px;background:var(--ink);padding:10px;box-shadow:0 30px 60px rgba(15,23,51,.25)}
-.screen{width:100%;height:100%;border-radius:26px;background:#fff;overflow:hidden;display:flex;flex-direction:column}
-.screen .top{background:linear-gradient(135deg,#ff9ac1,#c86bfa);height:150px;padding:16px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end}
-.screen .top b{font-size:18px}.screen .top span{font-size:11px;opacity:.9}
-.screen .rows{padding:12px;display:flex;flex-direction:column;gap:8px}
-.screen .row{display:flex;justify-content:space-between;font-size:11px;border-bottom:1px dashed var(--line);padding-bottom:6px}
-.screen .wa{margin:6px 12px;background:#25d366;color:#fff;border-radius:10px;text-align:center;font-size:12px;font-weight:700;padding:9px}
-.screen .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;padding:0 12px}
-.screen .tiles div{aspect-ratio:1;border-radius:8px}
+.lead{font-size:19px;color:var(--muted);margin:0 0 18px}
+.note{font-size:15px;color:var(--muted);margin:0 0 10px}
+.exlink{font-weight:700;text-decoration:none}
+
+/* ── Конструктор ── */
+.builder{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px;box-shadow:0 24px 60px rgba(15,23,51,.10);scroll-margin-top:80px}
+.bhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;font-size:14px;color:var(--muted);font-weight:500}
+.progress{height:6px;background:#edf0fa;border-radius:99px;overflow:hidden;margin-bottom:18px}
+.progress i{display:block;height:100%;width:33.3%;background:linear-gradient(90deg,var(--brand),var(--brand2));border-radius:99px;transition:width .3s}
+.stepx h3{margin:0 0 4px;font-size:22px}
+.stepx .hint{margin:0 0 14px;color:var(--muted);font-size:14px}
+.fields{display:flex;flex-direction:column;gap:12px;margin-top:12px}
+label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:14px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfd6ea;border-radius:12px;background:#fbfcff;color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--brand2);border-color:transparent}
+textarea{min-height:120px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;color:var(--muted)}
+.check input{width:20px;height:20px;flex:none;margin-top:2px}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:16px}
+.nav .btn.p{flex:1}
+.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0}
+.msg{padding:12px 14px;border-radius:12px;display:none;margin-top:12px}
+.msg.ok{display:block;background:#e7f7ee;color:#0b6b35}
+.msg.err{display:block;background:#fdecec;color:#9b1c1c}
+.small{font-size:13px;color:var(--muted);margin:12px 0 0}
+
 section{padding:46px 0}
 h2{font-size:clamp(24px,3.2vw,34px);margin:0 0 22px;letter-spacing:-.3px}
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -88,36 +107,23 @@ details p{margin:10px 0 0;color:var(--muted)}
 .about{display:flex;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
 .about .av{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:24px;flex:none}
 .about p{margin:0;color:var(--muted)}
-.formbox{background:#fff;border:1px solid var(--line);border-radius:24px;padding:28px;box-shadow:0 20px 50px rgba(15,23,51,.06)}
-form{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-label{display:flex;flex-direction:column;gap:6px;font-weight:500;font-size:14px}
-label.full,.full{grid-column:1/-1}
-input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1px solid #cfd6ea;border-radius:12px;background:#fbfcff;color:var(--ink);width:100%}
-input:focus,select:focus,textarea:focus{outline:2px solid var(--brand2);border-color:transparent}
-textarea{min-height:110px;resize:vertical}
-.check{flex-direction:row;align-items:flex-start;gap:10px;font-weight:400;color:var(--muted)}
-.check input{width:20px;height:20px;flex:none;margin-top:2px}
-.hp{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;opacity:0}
-.msg{grid-column:1/-1;padding:14px;border-radius:12px;display:none}
-.msg.ok{display:block;background:#e7f7ee;color:#0b6b35}
-.msg.err{display:block;background:#fdecec;color:#9b1c1c}
-.small{font-size:13px;color:var(--muted)}
 footer{padding:30px 0 50px;color:var(--muted);font-size:14px;text-align:center}
 .sticky{display:none}
-[dir=rtl] .flipx{transform:scaleX(-1)}
 @media (max-width:860px){
   nav a.l{display:none}
-  .hero{padding:34px 0 24px}
-  .hero .grid,.two{grid-template-columns:1fr}
-  .phone{display:none}
+  .hero{padding:24px 0 24px}
+  .hero .grid,.two{grid-template-columns:1fr;gap:18px}
+  .lead{font-size:17px;margin-bottom:10px}
+  .note{display:none}
   .cards,.steps{grid-template-columns:1fr 1fr}
   .ex{grid-template-columns:1fr}
-  form{grid-template-columns:1fr}
-  .sticky{display:flex;position:fixed;bottom:12px;inset-inline:12px;z-index:20}
+  .builder{padding:18px}
+  .sticky{display:flex;position:fixed;bottom:12px;inset-inline:12px;z-index:20;transition:opacity .2s}
+  .sticky.hide{opacity:0;pointer-events:none}
   .sticky .btn{width:100%}
   footer{padding-bottom:90px}
 }
-@media (max-width:480px){.cards,.steps{grid-template-columns:1fr}.lead{font-size:17px}}
+@media (max-width:480px){.cards,.steps{grid-template-columns:1fr}.two-col{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -137,18 +143,52 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;text-align:center}
     <span class="kicker" data-t="hero_kicker"></span>
     <h1 data-t="hero_title"></h1>
     <p class="lead" data-t="hero_sub"></p>
-    <div class="cta">
-      <a class="btn p" href="#form" data-t="hero_cta"></a>
-      <a class="btn s" href="#examples" data-t="hero_cta2"></a>
-    </div>
-    <div class="note" data-t="hero_note"></div>
+    <p class="note" data-t="hero_note"></p>
+    <a class="exlink" href="#examples" data-t="hero_cta2"></a>
   </div>
-  <div class="phone" aria-hidden="true"><div class="screen">
-    <div class="top"><b>Lina Nails</b><span>Ашдод · אשדוד</span></div>
-    <div class="wa">WhatsApp</div>
-    <div class="rows"><div class="row"><span>Гель-лак · ג'ל</span><span>₪120</span></div><div class="row"><span>Педикюр · פדיקור</span><span>₪150</span></div><div class="row"><span>Наращивание · בנייה</span><span>₪200</span></div></div>
-    <div class="tiles"><div style="background:#ffd1e3"></div><div style="background:#f6b3ff"></div><div style="background:#ffc6a8"></div></div>
-  </div></div>
+
+  <div class="builder" id="builder">
+    <div class="bhead"><span id="bstep"></span><span data-t="b_free"></span></div>
+    <div class="progress"><i id="pbar"></i></div>
+    <form id="lead" novalidate>
+      <div class="stepx" data-step="1">
+        <h3 data-t="st1_t"></h3>
+        <div class="fields">
+          <label><span data-t="f_name"></span><input name="business_name" maxlength="120" required autocomplete="organization"></label>
+          <label><span data-t="f_type"></span><input name="business_type" maxlength="120" data-tp="p_type"></label>
+          <div class="chips" id="chips"></div>
+          <label><span data-t="f_city"></span><input name="city" maxlength="80" data-tp="p_city"></label>
+        </div>
+        <div class="nav"><span></span><button class="btn p" type="button" data-go="2" data-t="next"></button></div>
+      </div>
+
+      <div class="stepx" data-step="2" hidden>
+        <h3 data-t="st2_t"></h3>
+        <p class="hint" data-t="st2_hint"></p>
+        <div class="fields">
+          <label><span data-t="f_details"></span><textarea name="details" maxlength="3000" data-tp="p_details"></textarea></label>
+          <label><span data-t="f_links"></span><input name="existing_links" maxlength="1000" inputmode="url"></label>
+        </div>
+        <div class="nav"><button class="btn g" type="button" data-go="1" data-t="back"></button><button class="btn p" type="button" data-go="3" data-t="next"></button></div>
+      </div>
+
+      <div class="stepx" data-step="3" hidden>
+        <h3 data-t="st3_t"></h3>
+        <div class="fields">
+          <div class="two-col">
+            <label><span data-t="f_method"></span><select name="contact_method"><option value="whatsapp" data-t="m_whatsapp"></option><option value="telegram" data-t="m_telegram"></option><option value="email" data-t="m_email"></option><option value="phone" data-t="m_phone"></option></select></label>
+            <label><span data-t="f_contact"></span><input name="contact" maxlength="120" required inputmode="text" autocomplete="tel"></label>
+          </div>
+          <label><span data-t="f_langs"></span><select name="languages"><option value="he+ru" data-t="l_both"></option><option value="he" data-t="l_he"></option><option value="ru" data-t="l_ru"></option><option value="he+ru+en" data-t="l_3"></option></select></label>
+          <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <label class="check"><input type="checkbox" name="consent" required><span data-t="f_consent"></span></label>
+        </div>
+        <div class="nav"><button class="btn g" type="button" data-go="2" data-t="back"></button><button class="btn p" type="submit" id="sendBtn" data-t="f_submit"></button></div>
+      </div>
+      <div class="msg" id="msg" role="status" aria-live="polite"></div>
+      <p class="small" data-t="privacy"></p>
+    </form>
+  </div>
 </div></section>
 
 <section><div class="wrap">
@@ -181,7 +221,7 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;text-align:center}
     <div class="for" data-t="price_note"></div>
     <p data-t="price_pay"></p>
     <p class="small" style="color:#c7cde3" data-t="price_domain"></p>
-    <a class="btn p" href="#form" data-t="price_cta"></a>
+    <a class="btn p" href="#builder" data-t="cta_make"></a>
   </div>
 </div></section>
 
@@ -205,49 +245,42 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:14px;text-align:center}
   <h2 style="margin-top:34px" data-t="about_title"></h2>
   <div class="about"><div class="av">V</div><p data-t="about_text"></p></div>
 </div></section>
-
-<section id="form"><div class="wrap">
-  <div class="formbox">
-    <h2 data-t="form_title" style="margin-bottom:6px"></h2>
-    <p class="sub" style="margin:0 0 20px" data-t="form_sub"></p>
-    <form id="lead" novalidate>
-      <label><span data-t="f_name"></span><input name="business_name" maxlength="120" required autocomplete="organization"></label>
-      <label><span data-t="f_type"></span><input name="business_type" maxlength="120" data-tp="p_type"></label>
-      <label><span data-t="f_city"></span><input name="city" maxlength="80" data-tp="p_city"></label>
-      <label><span data-t="f_langs"></span><select name="languages"><option value="he+ru" data-t="l_both"></option><option value="he" data-t="l_he"></option><option value="ru" data-t="l_ru"></option><option value="he+ru+en" data-t="l_3"></option></select></label>
-      <label><span data-t="f_method"></span><select name="contact_method"><option value="whatsapp" data-t="m_whatsapp"></option><option value="telegram" data-t="m_telegram"></option><option value="email" data-t="m_email"></option><option value="phone" data-t="m_phone"></option></select></label>
-      <label><span data-t="f_contact"></span><input name="contact" maxlength="120" required inputmode="text" autocomplete="tel"></label>
-      <label class="full"><span data-t="f_details"></span><textarea name="details" maxlength="3000" data-tp="p_details"></textarea></label>
-      <label class="full"><span data-t="f_links"></span><input name="existing_links" maxlength="1000" inputmode="url"></label>
-      <div class="hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>
-      <label class="check full"><input type="checkbox" name="consent" required><span data-t="f_consent"></span></label>
-      <div class="full"><button class="btn p" type="submit" id="sendBtn" style="width:100%" data-t="f_submit"></button></div>
-      <div class="msg" id="msg" role="status" aria-live="polite"></div>
-      <p class="small full" style="margin:0" data-t="privacy"></p>
-    </form>
-  </div>
-</div></section>
 </main>
 
-<div class="sticky"><a class="btn p" href="#form" data-t="hero_cta"></a></div>
+<div class="sticky" id="sticky"><a class="btn p" href="#builder" data-t="cta_make"></a></div>
 <footer><div class="wrap" data-t="footer"></div></footer>
 
 <script>
 const T={
-ru:{title:"Atar48 — сайт для бизнеса на иврите и русском за 48 часов",nav_examples:"Примеры",nav_price:"Цена",nav_faq:"Вопросы",
-hero_kicker:"Для малого бизнеса в Израиле",hero_title:"Сайт для вашего бизнеса на иврите и русском — за 48 часов",
-hero_sub:"Анкета на 2 минуты — и вы сразу видите черновик своего сайта. Понравился — доводим и запускаем. Не понравился — ничего не должны.",
-hero_cta:"Создать черновик бесплатно",hero_cta2:"Посмотреть примеры",hero_note:"Без встреч и долгих созвонов — всё в переписке.",
+ru:{title:"Atar48 — сайт для бизнеса за 2 минуты, на иврите и русском",nav_examples:"Примеры",nav_price:"Цена",nav_faq:"Вопросы",
+hero_kicker:"Конструктор сайтов для бизнеса в Израиле",hero_title:"Создайте сайт своего бизнеса — за 2 минуты",
+hero_sub:"3 простых вопроса — и вы сразу видите свой сайт на иврите и русском: выбираете стиль, добавляете фото. Бесплатно.",
+hero_note:"Понравится — запустим его на вашем адресе за ₪490. Без абонплаты.",hero_cta2:"Посмотреть примеры ↓",
+b_step:"Шаг {n} из 3",b_free:"Бесплатно",
+st1_t:"О вашем бизнесе",st2_t:"Услуги и цены",st2_hint:"Можно пропустить — добавите потом.",st3_t:"Куда писать клиентам",
+next:"Дальше →",back:"← Назад",
+chips:["Маникюр","Барбершоп","Электрик","Торты на заказ","Репетитор","Ремонт"],
+f_name:"Название бизнеса",f_type:"Чем занимаетесь",p_type:"или выберите ниже",f_city:"Город",p_city:"например: Ашдод",
+f_details:"Услуги и цены — каждая с новой строки",p_details:"Маникюр — ₪120\nПедикюр — ₪150",
+f_links:"Instagram или Facebook (если есть)",
+f_method:"Как клиентам связаться с вами",m_whatsapp:"WhatsApp",m_telegram:"Telegram",m_email:"Почта",m_phone:"Телефон",
+f_contact:"Номер / ник / почта",f_langs:"Языки сайта",l_both:"Иврит + русский",l_he:"Только иврит",l_ru:"Только русский",l_3:"Иврит + русский + английский",
+f_consent:"Согласен(на), чтобы со мной связались по этому сайту",
+f_submit:"Создать мой сайт",cta_make:"Создать мой сайт",f_sending:"Собираю ваш сайт…",
+f_ok:"Готово! Открываю ваш сайт…",f_open:"Открыть мой сайт →",
+f_err:"Не отправилось. Проверьте интернет и попробуйте ещё раз.",
+f_req1:"Напишите название бизнеса.",f_req:"Укажите контакт и отметьте согласие.",
+privacy:"Данные используются только для вашего сайта и связи с вами.",
 b1_t:"Вас находят в Google",b1_d:"Сайт, который понятен и Google, и клиенту с телефона.",
 b2_t:"Иврит + русский",b2_d:"Один сайт для обеих аудиторий — без потери клиентов.",
 b3_t:"Кнопки WhatsApp и звонка",b3_d:"Клиенту — один клик, вам — заявка.",
-b4_t:"Без абонплаты за хостинг",b4_d:"Платите один раз за работу, без ежемесячных счетов.",
+b4_t:"Без абонплаты",b4_d:"Платите один раз за запуск, без ежемесячных счетов.",
 how_title:"Как это работает",
-s1_t:"Анкета за 2 минуты",s1_d:"Название, услуги, цены, контакты. Можно просто прислать ссылку на Instagram или Facebook.",
-s2_t:"Черновик — сразу",s2_d:"Сразу после анкеты открывается черновик вашего сайта. Бесплатно.",
+s1_t:"Ответьте на 3 вопроса",s1_d:"Название, услуги и контакты. 2 минуты.",
+s2_t:"Сайт — сразу",s2_d:"Сайт открывается сразу: выбираете стиль и добавляете фото. Бесплатно.",
 s3_t:"Доводка",s3_d:"Доводим тексты и фото, добавляем второй язык. Два круга правок.",
-s4_t:"Понравилось — оплата",s4_d:"Bit, PayBox или PayPal. Запускаем сайт на вашем адресе.",
-inc_title:"Что входит",
+s4_t:"Запуск",s4_d:"Оплата Bit, PayBox или PayPal — и сайт работает на вашем адресе.",
+inc_title:"Что входит в запуск",
 inc1:"Одностраничный сайт: о бизнесе, услуги и цены, работы, отзывы, контакты, карта",
 inc2:"Иврит + русский (английский — по желанию)",
 inc3:"Кнопки: WhatsApp, звонок, навигация Waze / Google Maps",
@@ -255,48 +288,50 @@ inc4:"Удобно открывать с телефона",
 inc5:"Базовая настройка Google: индексация и ссылка на ваш профиль в Google Картах",
 inc6:"Два круга правок, а мелкие правки в первый месяц — бесплатно",
 price_badge:"Цена запуска",price_note:"для первых 10 клиентов",
-price_pay:"Платите только после того, как черновик понравился. Bit · PayBox · PayPal",
+price_pay:"Создать и посмотреть сайт — бесплатно. Платите, только если решили запускать. Bit · PayBox · PayPal",
 price_domain:"Домен (например, name.co.il) — по желанию, оплачивается отдельно регистратору.",
-price_cta:"Хочу черновик",
 ex_title:"Примеры",ex_note:"Демо-сайты вымышленных бизнесов — так может выглядеть ваш.",
 ex1_t:"Студия маникюра",ex1_d:"Запись через WhatsApp, прайс, часы работы",
 ex2_t:"Электрик",ex2_d:"Срочный вызов, услуги, район работы",ex_open:"Открыть →",
 faq_title:"Вопросы",
-q1:"Почему дешевле, чем у студий?",a1:"Я делаю сайты с помощью ИИ: черновик — за часы, а не за недели. Но каждый сайт проверяю и дорабатываю сам.",
-q2:"А если черновик не понравится?",a2:"Вы ничего не платите.",
-q3:"Мне нужно разбираться в сайтах?",a3:"Нет. Пришлите название, услуги, цены, фото и контакты — остальное сделаю я.",
+q1:"Почему дешевле, чем у студий?",a1:"Сайт собирается автоматически за минуты, а не за недели. Но перед запуском каждый сайт проверяю и дорабатываю я.",
+q2:"А если сайт не понравится?",a2:"Вы ничего не платите.",
+q3:"Мне нужно разбираться в сайтах?",a3:"Нет. Ответьте на 3 вопроса — сайт соберётся сам. Тексты и фото доведу я.",
 q4:"Чей это сайт?",a4:"Ваш. Отдаю файлы и все доступы.",
 q5:"Как мы общаемся?",a5:"В переписке: WhatsApp, Telegram или почта. Без встреч и долгих созвонов.",
-q6:"А если у меня уже есть сайт?",a6:"Сделаю новую версию на двух языках — сравните и решите.",
+q6:"А если у меня уже есть сайт?",a6:"Создайте новый здесь за 2 минуты — сравните и решите.",
 about_title:"Кто делает",
 about_text:"Валерий, Ашдод. Full-stack разработчик. Говорю на иврите, русском и украинском — тексты на обоих языках проверяю сам, без кривого автоперевода.",
-form_title:"Создать черновик сайта",form_sub:"Черновик откроется сразу после отправки. Бесплатно и без обязательств.",
-f_name:"Название бизнеса",f_type:"Чем занимаетесь",p_type:"например: маникюр, электрик, кондитерская",f_city:"Город",p_city:"например: Ашдод",
-f_method:"Как с вами связаться",m_whatsapp:"WhatsApp",m_telegram:"Telegram",m_email:"Почта",m_phone:"Телефон",
-f_contact:"Номер / ник / почта",f_langs:"Языки сайта",l_both:"Иврит + русский",l_he:"Только иврит",l_ru:"Только русский",l_3:"Иврит + русский + английский",
-f_details:"Расскажите о бизнесе",p_details:"Каждая услуга с новой строки, например:\nМаникюр — ₪120\nПедикюр — ₪150",
-f_links:"Ссылки (Instagram, Facebook, Google Карты, старый сайт)",
-f_consent:"Согласен(на), чтобы со мной связались по этой заявке",
-f_submit:"Создать черновик сайта",f_sending:"Создаю черновик…",
-f_ok:"Готово! Открываю ваш черновик…",f_open:"Открыть черновик →",
-f_err:"Не отправилось. Проверьте интернет и попробуйте ещё раз.",
-f_req:"Заполните название бизнеса, контакт и отметьте согласие.",
-privacy:"Данные из анкеты используются только для связи по вашей заявке.",
 footer:"© 2026 Atar48 · Ашдод, Израиль"},
-he:{title:"Atar48 — אתר לעסק בעברית וברוסית תוך 48 שעות",nav_examples:"דוגמאות",nav_price:"מחיר",nav_faq:"שאלות",
-hero_kicker:"לעסקים קטנים בישראל",hero_title:"אתר לעסק שלך בעברית וברוסית — תוך 48 שעות",
-hero_sub:"שאלון של 2 דקות — ומיד רואים טיוטה של האתר שלך. אהבת — משפרים ומעלים לאוויר. לא אהבת — לא חייבים כלום.",
-hero_cta:"ליצירת טיוטה בחינם",hero_cta2:"לראות דוגמאות",hero_note:"בלי פגישות ובלי שיחות ארוכות — הכול בכתב.",
-b1_t:"מוצאים אותך בגוגל",b1_d:"אתר שגם גוגל וגם לקוח מהנייד מבינים.",
+he:{title:"Atar48 — אתר לעסק תוך 2 דקות, בעברית וברוסית",nav_examples:"דוגמאות",nav_price:"מחיר",nav_faq:"שאלות",
+hero_kicker:"בונה אתרים לעסקים בישראל",hero_title:"צרו אתר לעסק שלכם — תוך 2 דקות",
+hero_sub:"3 שאלות פשוטות — ומיד רואים את האתר שלכם בעברית וברוסית: בוחרים סגנון ומוסיפים תמונות. בחינם.",
+hero_note:"אהבתם — נעלה את האתר לאוויר בכתובת שלכם ב-490 ₪. בלי תשלום חודשי.",hero_cta2:"לראות דוגמאות ↓",
+b_step:"שלב {n} מתוך 3",b_free:"בחינם",
+st1_t:"על העסק שלכם",st2_t:"שירותים ומחירים",st2_hint:"אפשר לדלג — מוסיפים אחר כך.",st3_t:"לאן לקוחות יכתבו",
+next:"הבא ←",back:"→ חזרה",
+chips:["ציפורניים","מספרה","חשמלאי","עוגות","מורה פרטי","שיפוצים"],
+f_name:"שם העסק",f_type:"במה העסק עוסק",p_type:"או לבחור למטה",f_city:"עיר",p_city:"למשל: אשדוד",
+f_details:"שירותים ומחירים — כל אחד בשורה חדשה",p_details:"מניקור — 120 ₪\nפדיקור — 150 ₪",
+f_links:"אינסטגרם או פייסבוק (אם יש)",
+f_method:"איך לקוחות יפנו אליכם",m_whatsapp:"וואטסאפ",m_telegram:"טלגרם",m_email:"מייל",m_phone:"טלפון",
+f_contact:"מספר / שם משתמש / מייל",f_langs:"שפות האתר",l_both:"עברית + רוסית",l_he:"רק עברית",l_ru:"רק רוסית",l_3:"עברית + רוסית + אנגלית",
+f_consent:"אני מסכים/ה שיחזרו אליי בנוגע לאתר",
+f_submit:"ליצירת האתר שלי",cta_make:"ליצירת האתר שלי",f_sending:"בונה את האתר שלך…",
+f_ok:"מוכן! פותח את האתר שלך…",f_open:"לפתוח את האתר שלי ←",
+f_err:"השליחה נכשלה. כדאי לבדוק את החיבור ולנסות שוב.",
+f_req1:"נא לכתוב את שם העסק.",f_req:"נא למלא פרטי קשר ולסמן הסכמה.",
+privacy:"הפרטים משמשים רק לאתר שלכם וכדי לחזור אליכם.",
+b1_t:"מוצאים אתכם בגוגל",b1_d:"אתר שגם גוגל וגם לקוח מהנייד מבינים.",
 b2_t:"עברית + רוסית",b2_d:"אתר אחד לשני קהלים — בלי לאבד לקוחות.",
-b3_t:"כפתורי וואטסאפ וחיוג",b3_d:"ללקוח — לחיצה אחת, לך — פנייה.",
-b4_t:"בלי תשלום חודשי על אחסון",b4_d:"משלמים פעם אחת על העבודה, בלי חשבון כל חודש.",
+b3_t:"כפתורי וואטסאפ וחיוג",b3_d:"ללקוח — לחיצה אחת, לכם — פנייה.",
+b4_t:"בלי תשלום חודשי",b4_d:"משלמים פעם אחת על העלייה לאוויר, בלי חשבון כל חודש.",
 how_title:"איך זה עובד",
-s1_t:"שאלון של 2 דקות",s1_d:"שם, שירותים, מחירים, פרטי קשר. אפשר פשוט לשלוח קישור לאינסטגרם או לפייסבוק.",
-s2_t:"טיוטה — מיד",s2_d:"מיד אחרי השאלון נפתחת טיוטה של האתר שלך. בחינם.",
+s1_t:"עונים על 3 שאלות",s1_d:"שם העסק, שירותים ופרטי קשר. 2 דקות.",
+s2_t:"האתר — מיד",s2_d:"האתר נפתח מיד: בוחרים סגנון ומוסיפים תמונות. בחינם.",
 s3_t:"השלמה",s3_d:"משפרים טקסטים ותמונות, מוסיפים שפה שנייה. שני סבבי תיקונים.",
-s4_t:"אהבת? משלמים",s4_d:"ביט, פייבוקס או PayPal. האתר עולה לאוויר בכתובת שלך.",
-inc_title:"מה כלול",
+s4_t:"עולים לאוויר",s4_d:"משלמים בביט, פייבוקס או PayPal — והאתר עובד בכתובת שלכם.",
+inc_title:"מה כלול בעלייה לאוויר",
 inc1:"אתר בעמוד אחד: על העסק, שירותים ומחירים, עבודות, ביקורות, יצירת קשר ומפה",
 inc2:"עברית + רוסית (אנגלית — לפי בקשה)",
 inc3:"כפתורים: וואטסאפ, חיוג, ניווט ב-Waze / Google Maps",
@@ -304,33 +339,20 @@ inc4:"נוח לפתוח מהנייד",
 inc5:"הגדרה בסיסית בגוגל: אינדוקס וקישור לפרופיל העסק במפות גוגל",
 inc6:"שני סבבי תיקונים, ותיקונים קטנים בחודש הראשון — בחינם",
 price_badge:"מחיר השקה",price_note:"ל-10 הלקוחות הראשונים",
-price_pay:"משלמים רק אחרי שהטיוטה מצאה חן. ביט · פייבוקס · PayPal",
+price_pay:"ליצור ולראות את האתר — בחינם. משלמים רק אם מחליטים לעלות לאוויר. ביט · פייבוקס · PayPal",
 price_domain:"דומיין (למשל name.co.il) — לפי רצון, בתשלום נפרד לרשם הדומיינים.",
-price_cta:"אני רוצה טיוטה",
-ex_title:"דוגמאות",ex_note:"אתרי הדגמה של עסקים בדיוניים — ככה יכול להיראות האתר שלך.",
+ex_title:"דוגמאות",ex_note:"אתרי הדגמה של עסקים בדיוניים — ככה יכול להיראות האתר שלכם.",
 ex1_t:"סטודיו לציפורניים",ex1_d:"קביעת תור בוואטסאפ, מחירון, שעות פתיחה",
 ex2_t:"חשמלאי",ex2_d:"קריאה דחופה, שירותים, אזור שירות",ex_open:"לפתוח ←",
 faq_title:"שאלות",
-q1:"למה זה זול יותר מסטודיו?",a1:"אני בונה אתרים בעזרת בינה מלאכותית: טיוטה תוך שעות, לא שבועות. כל אתר אני בודק ומשפר בעצמי.",
-q2:"ומה אם הטיוטה לא תמצא חן?",a2:"לא משלמים כלום.",
-q3:"צריך להבין באתרים?",a3:"לא. שולחים שם, שירותים, מחירים, תמונות ופרטי קשר — את השאר אני עושה.",
-q4:"של מי האתר?",a4:"שלך. מקבלים את הקבצים ואת כל הגישות.",
+q1:"למה זה זול יותר מסטודיו?",a1:"האתר נבנה אוטומטית תוך דקות, לא שבועות. לפני העלייה לאוויר אני בודק ומשפר כל אתר בעצמי.",
+q2:"ומה אם האתר לא ימצא חן?",a2:"לא משלמים כלום.",
+q3:"צריך להבין באתרים?",a3:"לא. עונים על 3 שאלות — והאתר נבנה לבד. את הטקסטים והתמונות אני משלים.",
+q4:"של מי האתר?",a4:"שלכם. מקבלים את הקבצים ואת כל הגישות.",
 q5:"איך מתקשרים?",a5:"בכתב: וואטסאפ, טלגרם או מייל. בלי פגישות ובלי שיחות ארוכות.",
-q6:"ואם כבר יש לי אתר?",a6:"אכין גרסה חדשה בשתי שפות — משווים ומחליטים.",
+q6:"ואם כבר יש לי אתר?",a6:"צרו כאן אתר חדש תוך 2 דקות — משווים ומחליטים.",
 about_title:"מי בונה",
 about_text:"ולרי, אשדוד. מפתח Full-stack. מדבר עברית, רוסית ואוקראינית — את הטקסטים בשתי השפות אני בודק בעצמי, בלי תרגום מכונה עקום.",
-form_title:"ליצירת טיוטה של האתר",form_sub:"הטיוטה תיפתח מיד אחרי השליחה. בחינם ובלי התחייבות.",
-f_name:"שם העסק",f_type:"במה העסק עוסק",p_type:"למשל: ציפורניים, חשמלאי, קונדיטוריה",f_city:"עיר",p_city:"למשל: אשדוד",
-f_method:"איך לחזור אליך",m_whatsapp:"וואטסאפ",m_telegram:"טלגרם",m_email:"מייל",m_phone:"טלפון",
-f_contact:"מספר / שם משתמש / מייל",f_langs:"שפות האתר",l_both:"עברית + רוסית",l_he:"רק עברית",l_ru:"רק רוסית",l_3:"עברית + רוסית + אנגלית",
-f_details:"ספרו על העסק",p_details:"כל שירות בשורה חדשה, למשל:\nמניקור — 120 ₪\nפדיקור — 150 ₪",
-f_links:"קישורים (אינסטגרם, פייסבוק, מפות גוגל, אתר ישן)",
-f_consent:"אני מסכים/ה שיחזרו אליי בנוגע לפנייה הזו",
-f_submit:"ליצירת טיוטה",f_sending:"יוצר טיוטה…",
-f_ok:"מוכן! פותח את הטיוטה שלך…",f_open:"לפתוח את הטיוטה ←",
-f_err:"השליחה נכשלה. כדאי לבדוק את החיבור ולנסות שוב.",
-f_req:"נא למלא שם עסק ופרטי קשר ולסמן הסכמה.",
-privacy:"הפרטים משמשים רק כדי לחזור אליך בנוגע לפנייה.",
 footer:"© 2026 Atar48 · אשדוד, ישראל"}
 };
 const qs=new URLSearchParams(location.search);
@@ -341,7 +363,7 @@ function setLang(l){
   lang=l;const d=T[l];
   document.documentElement.lang=l;document.documentElement.dir=l==='he'?'rtl':'ltr';
   document.title=d.title;
-  document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(d[k]!==undefined)el.textContent=d[k]});
+  document.querySelectorAll('[data-t]').forEach(el=>{const k=el.dataset.t;if(typeof d[k]==='string')el.textContent=d[k]});
   document.querySelectorAll('[data-tp]').forEach(el=>{const k=el.dataset.tp;if(d[k]!==undefined)el.placeholder=d[k]});
   document.querySelectorAll('.lang button').forEach(b=>b.classList.toggle('on',b.dataset.lang===l));
   document.querySelectorAll('[data-demo]').forEach(a=>{a.href=a.dataset.demo+'?lang='+l});
@@ -356,15 +378,49 @@ const KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6
 const FN='https://ldilkyeobszdvphhlbuj.supabase.co/functions/v1/atar48-generate';
 const t0=Date.now();
 const form=document.getElementById('lead'),msg=document.getElementById('msg'),btn=document.getElementById('sendBtn');
-let lastMsg=null;
+const steps=Array.from(form.querySelectorAll('.stepx'));
+let cur=1,lastMsg=null;
 function show(cls,key){lastMsg=key;msg.className='msg '+cls;msg.textContent=T[lang][key]}
-window.__rerender=()=>{if(lastMsg)msg.textContent=T[lang][lastMsg]};
+function hideMsg(){lastMsg=null;msg.className='msg';msg.textContent=''}
+function go(n){
+  cur=n;
+  steps.forEach(s=>{s.hidden=Number(s.dataset.step)!==n});
+  document.getElementById('bstep').textContent=T[lang].b_step.replace('{n}',n);
+  document.getElementById('pbar').style.width=(n/3*100)+'%';
+}
+function renderChips(){
+  const box=document.getElementById('chips');
+  const curType=form.business_type.value.trim();
+  box.replaceChildren(...T[lang].chips.map(c=>{
+    const b=document.createElement('button');b.type='button';b.className='chip'+(c===curType?' on':'');b.textContent=c;
+    b.addEventListener('click',()=>{form.business_type.value=c;box.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===b))});
+    return b;
+  }));
+}
+window.__rerender=()=>{go(cur);renderChips();if(lastMsg)msg.textContent=T[lang][lastMsg]};
+window.__rerender();
+form.business_type.addEventListener('input',()=>document.querySelectorAll('#chips .chip').forEach(x=>x.classList.toggle('on',x.textContent===form.business_type.value.trim())));
+form.addEventListener('click',e=>{
+  const b=e.target.closest('[data-go]');if(!b)return;
+  e.preventDefault();
+  const to=Number(b.dataset.go);
+  if(to>cur&&cur===1&&!form.business_name.value.trim()){show('err','f_req1');form.business_name.focus();return}
+  hideMsg();go(to);
+  const first=steps[to-1].querySelector('input:not([type=checkbox]),textarea');
+  if(first&&to>1)first.focus({preventScroll:true});
+  const top=document.getElementById('builder').getBoundingClientRect().top;
+  if(top<0)document.getElementById('builder').scrollIntoView({behavior:'smooth',block:'start'});
+});
+form.addEventListener('keydown',e=>{
+  if(e.key==='Enter'&&e.target.tagName==='INPUT'&&cur<3){e.preventDefault();const nb=steps[cur-1].querySelector('[data-go="'+(cur+1)+'"]');if(nb)nb.click()}
+});
 form.addEventListener('submit',async e=>{
   e.preventDefault();
   const f=new FormData(form);
   const val=k=>(f.get(k)||'').toString().trim();
   if(val('website')||Date.now()-t0<3000){show('ok','f_ok');form.reset();return}
-  if(!val('business_name')||val('contact').length<3||!f.get('consent')){show('err','f_req');return}
+  if(!val('business_name')){go(1);show('err','f_req1');return}
+  if(val('contact').length<3||!f.get('consent')){show('err','f_req');return}
   const leadId=(window.crypto&&crypto.randomUUID)?crypto.randomUUID():'xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx'.replace(/[xy]/g,ch=>{const r=Math.random()*16|0;return(ch==='x'?r:(r&3|8)).toString(16)});
   const body={id:leadId,business_name:val('business_name'),business_type:val('business_type')||null,city:val('city')||null,
     contact:val('contact'),contact_method:val('contact_method')||null,languages:val('languages')||null,
@@ -374,7 +430,7 @@ form.addEventListener('submit',async e=>{
   try{
     const r=await fetch(SB,{method:'POST',headers:{'apikey':KEY,'Authorization':'Bearer '+KEY,'Content-Type':'application/json','Prefer':'return=minimal'},body:JSON.stringify(body)});
     if(!r.ok)throw new Error(r.status);
-    show('ok','f_ok');form.reset();
+    show('ok','f_ok');
     const draftUrl='draft.html?id='+leadId+'&lang='+lang;
     try{fetch(FN,{method:'POST',keepalive:true,headers:{'apikey':KEY,'Authorization':'Bearer '+KEY,'Content-Type':'application/json'},body:JSON.stringify({id:leadId,mode:'notify'})})}catch(e){}
     const link=document.createElement('a');link.href=draftUrl;link.className='btn p';link.style.marginTop='10px';link.textContent=T[lang].f_open;
@@ -383,6 +439,10 @@ form.addEventListener('submit',async e=>{
   }catch(err){show('err','f_err')}
   finally{btn.disabled=false;btn.textContent=T[lang].f_submit}
 });
+const sticky=document.getElementById('sticky');
+if('IntersectionObserver' in window){
+  new IntersectionObserver(es=>{es.forEach(en=>sticky.classList.toggle('hide',en.isIntersecting))},{threshold:.05}).observe(document.getElementById('builder'));
+}
 </script>
 </body>
 </html>
